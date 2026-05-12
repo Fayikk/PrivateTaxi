@@ -10,9 +10,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "ATransportation - Safe and Comfortable Transportation Services",
-  description: "Airport transfer, corporate transportation, VIP chauffeur and 24/7 taxi services. We are always with you with our professional drivers and luxury vehicle fleet.",
-  keywords: ["transportation", "transfer", "taxi", "airport transfer", "corporate transportation", "VIP chauffeur", "car service"],
+  title: "Premium Transfer - Safe and Comfortable Transportation",
+  description: "5 years of experience, 2000+ happy passengers. Professional drivers available 24/7 for airport transfers, city transportation and special events.",
+  keywords: ["transfer", "transportation", "taxi", "airport transfer", "city transport", "professional driver", "reservation"],
 };
 
 export default function RootLayout({

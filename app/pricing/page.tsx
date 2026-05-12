@@ -309,7 +309,7 @@ export default function PricingPage() {
                           : 'bg-gray-100 text-gray-900 hover:bg-gray-200'
                       }`}
                     >
-                      {pkg.price === 'Özel' ? 'İletişime Geç' : 'Paketi Seç'}
+                      {pkg.price === 'Custom' ? 'Contact Us' : 'Select Package'}
                     </Link>
                   </div>
                 </div>
