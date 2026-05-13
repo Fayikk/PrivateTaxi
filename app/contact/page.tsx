@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { useForm } from 'react-hook-form';
-import { Phone, Mail, MapPin, Clock, Send } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock, Send, MessageSquare } from 'lucide-react';
 
 type ContactFormData = {
   name: string;
@@ -45,9 +45,15 @@ export default function ContactPage() {
             <h1 className="text-5xl md:text-6xl font-bold mt-4 mb-6">
               Get in Touch with Us
             </h1>
-            <p className="text-xl text-gray-300">
+            <p className="text-xl text-gray-300 mb-4">
               You can always reach us for your questions, suggestions, or reservation requests
             </p>
+            <div className="bg-blue-600/20 backdrop-blur-sm border border-blue-400/30 rounded-2xl px-6 py-4 max-w-2xl mx-auto">
+              <p className="text-blue-100 font-medium flex items-center justify-center gap-2">
+                <MessageSquare className="w-5 h-5" />
+                <span>Preferred Contact: <strong className="text-white">Text Message</strong> for faster service</span>
+              </p>
+            </div>
           </div>
         </div>
       </section>
@@ -58,19 +64,38 @@ export default function ContactPage() {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
             {/* Contact Info Cards */}
             <div className="space-y-6">
+              <div className="bg-white rounded-2xl p-8 shadow-lg border-2 border-blue-500">
+                <div className="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-4">
+                  <MessageSquare className="w-7 h-7 text-blue-600" />
+                </div>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">Text Message (Preferred)</h3>
+                <p className="text-gray-600 mb-4">
+                  For faster reservations - Available 24/7
+                </p>
+                <a
+                  href="sms:+13072030770"
+                  className="text-blue-600 font-semibold hover:text-blue-700 transition-colors text-lg block mb-2"
+                >
+                  (307) 203-0770
+                </a>
+                <p className="text-xs text-green-600 font-semibold">
+                  ✓ Recommended for reservations
+                </p>
+              </div>
+
               <div className="bg-white rounded-2xl p-8 shadow-lg">
                 <div className="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-4">
                   <Phone className="w-7 h-7 text-blue-600" />
                 </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-2">Phone</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">Phone / WhatsApp</h3>
                 <p className="text-gray-600 mb-4">
-                  You can call 24/7
+                  You can also call or use WhatsApp
                 </p>
                 <a
-                  href="tel:+905551234567"
+                  href="tel:+13072030770"
                   className="text-blue-600 font-semibold hover:text-blue-700 transition-colors text-lg"
                 >
-                  +90 555 123 45 67
+                  (307) 203-0770
                 </a>
               </div>
 
@@ -80,13 +105,13 @@ export default function ContactPage() {
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-2">Email</h3>
                 <p className="text-gray-600 mb-4">
-                  Send a message
+                  Send us an email
                 </p>
                 <a
-                  href="mailto:info@atransportation.com"
-                  className="text-blue-600 font-semibold hover:text-blue-700 transition-colors"
+                  href="mailto:contact@jacksonholetransfer.com"
+                  className="text-blue-600 font-semibold hover:text-blue-700 transition-colors break-all"
                 >
-                  info@atransportation.com
+                  contact@jacksonholetransfer.com
                 </a>
               </div>
 
@@ -94,13 +119,13 @@ export default function ContactPage() {
                 <div className="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-4">
                   <MapPin className="w-7 h-7 text-blue-600" />
                 </div>
-                <h3 className="text-xl font-bold text-gray-900 mb-2">Address</h3>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">Service Area</h3>
                 <p className="text-gray-600 mb-4">
-                  Visit our office
+                  We serve the Jackson Hole area
                 </p>
                 <address className="text-gray-700 not-italic">
-                  Sisli, Istanbul<br />
-                  Turkey
+                  Jackson Hole, Wyoming<br />
+                  United States
                 </address>
               </div>
 

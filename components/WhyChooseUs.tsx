@@ -93,7 +93,7 @@ export default function WhyChooseUs() {
           {[
             { number: '10K+', label: 'Happy Customers' },
             { number: '50+', label: 'Professional Drivers' },
-            { number: '5+', label: 'Years of Experience' },
+            { number: '13+', label: 'Years of Experience' },
             { number: '98%', label: 'Satisfaction Rate' },
           ].map((stat, idx) => (
             <div key={idx} className="text-center">
